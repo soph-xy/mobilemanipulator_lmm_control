@@ -6,11 +6,10 @@ This is a user interface running on WebSocket for a DJI Robomaster EP chassis an
 ```
 pip install websockets python-can robomaster
 ```
-* `pcan_cybergear.py` open in the same folder
 * A CAN driver on the onboard computer
 
 ## Preparing the code
-Download  `robot_control_server.py`, `robot_control_tabs3.html`, and `index.html` to the onboard computer for the robot. Remember to change the URL in `index` to the name of the `robot_control_tabs3` file, especially if it was renamed.  
+Download  `robot_control_server.py`, `robot_control_tabs3.html`, and `index.html` to the onboard computer for the robot, as well as `pcan_cybergear.py` if not downloaded already. Remember to change the URL in `index` to the name of the `robot_control_tabs3` file, especially if it was renamed.  
 <br>
 If there is a specific CSV sequence you want to run, customize the `run_sequence` function as needed, and change the file name called in `csv_path`.
 
@@ -36,6 +35,6 @@ Serving HTTP on :: port 8000 (http://[::]:8000/) ...
 ```
 on the second. The number after "port" should match whichever one was ran in the `http.server` command.  
 <br>
-On the device with which you want to control the robot, connect to the same Wi-Fi as the robot. Open a tab with the URL `(http://[::]:8000/)`, with the `[::]` replaced by the IP address of the robot. Once the UI appears, replace the string of numbers after `ws://` along the top with the IP address of the robot, followed by `:8765`.  
-Finally, press `Connect`. 
+On the device with which you want to control the robot, connect to the same Wi-Fi network. Open a tab with the URL `(http://[::]:8000/)`, with the `[::]` replaced by the IP address of the robot. Once the UI appears, replace the string of numbers after `ws://` along the top with that same IP address, followed by `:8765`.  
+Finally, press the blue `Connect` button.
 
