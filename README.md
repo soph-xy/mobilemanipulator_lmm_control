@@ -10,7 +10,9 @@ pip install websockets python-can robomaster
 * A CAN driver on the onboard computer
 
 ## Preparing the code
-Download  `robot_control_server.py`, `robot_control_tabs3.html`, and `index.html` to the onboard computer for the robot. Remember to change the URL in `index` to the name of the `robot_control_tabs3` file, especially if it was renamed.
+Download  `robot_control_server.py`, `robot_control_tabs3.html`, and `index.html` to the onboard computer for the robot. Remember to change the URL in `index` to the name of the `robot_control_tabs3` file, especially if it was renamed.  
+<br>
+If there is a specific CSV sequence you want to run, customize the `run_sequence` function as needed, and change the file name called in `csv_path`.
 
 ## Running the code
 On the onboard computer, in a Terminal window opened from the repo directory, run:  
