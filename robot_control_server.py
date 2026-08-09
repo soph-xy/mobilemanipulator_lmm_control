@@ -104,9 +104,9 @@ def reset_chassis():
 
     print("Chassis origin reset.")
 
-#ep_chassis.sub_position(freq=10, callback=position_handler)
-#ep_chassis.sub_attitude(freq=10, callback=attitude_handler)
-#ep_chassis.sub_esc(freq=10, callback=esc_handler)
+ep_chassis.sub_position(freq=10, callback=position_handler)
+ep_chassis.sub_attitude(freq=10, callback=attitude_handler)
+ep_chassis.sub_esc(freq=10, callback=esc_handler)
 
 def load_sequence(csv_path):
     data = defaultdict(list)
