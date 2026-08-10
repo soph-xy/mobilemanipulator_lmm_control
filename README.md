@@ -11,7 +11,10 @@ pip install websockets python-can robomaster
 ## Preparing the code
 Download  `robot_control_server.py`, `robot_control_tabs3.html`, and `index.html` to the onboard computer for the robot, as well as `pcan_cybergear.py` if not downloaded already. Remember to change the URL in `index` to the name of the `robot_control_tabs3` file, especially if it was renamed.  
 <br>
-If there is a specific CSV sequence you want to run, customize the `run_sequence` function as needed, and change the file name called in `csv_path`.
+If there is a specific CSV sequence you want to run, customize the `run_sequence` function as needed, and change the file name called in `csv_path`.  
+
+#### Writing a CSV file
+If the goal is to write a CSV file, run the `csv_writer.py` file. Change the `angletop` and `anglebot` values, as well as the writing function as needed.
 
 ## Running the code
 On the onboard computer, in a Terminal window opened from the repo directory, run:  
